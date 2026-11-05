@@ -1,0 +1,3285 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://byabbe.se/codicum-static-iiif-playground/wip-collections/codex400_collection.json",
+  "type": "Collection",
+  "label": {
+    "sv": [
+      "Codex 400 – Biblia (fragment, Riksarkivet)"
+    ]
+  },
+  "summary": {
+    "sv": [
+      "37 fragment av Codex 400 (Biblia), 15. Jh.."
+    ]
+  },
+  "requiredStatement": {
+    "label": {
+      "sv": [
+        "Källa"
+      ]
+    },
+    "value": {
+      "sv": [
+        "Riksarkivet (Sverige)"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000437/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 437"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Östergötlands handlingar, 1589:11:1. 1rv Ier 46,4-47,3."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "437"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Östergötlands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1589:11:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Ier 46,4-47,3."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000974/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 974"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Provianträkenskaper, Linköping/Norrköping 1564-1579. 1570 Räk.. 1rv Ier 10,23-12,1."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "974"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Provianträkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Linköping/Norrköping 1564-1579. 1570 Räk."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Ier 10,23-12,1."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002584/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 2584"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Gästriklands handlingar, 1601:6:1. 1rv Ier 37,6 -38,11."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "2584"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Gästriklands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1601:6:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Ier 37,6 -38,11."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002832/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 2832"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Jämtlands och Härjedalens handlingar, 1566:6:1. 1rv Nm 13,17-14,13."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "2832"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Jämtlands och Härjedalens handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1566:6:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Nm 13,17-14,13."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002837/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 2837"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Jämtlands och Härjedalens handlingar, 1567:6:1. 1rv Nm 6,14-7,13."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "2837"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Jämtlands och Härjedalens handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1567:6:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Nm 6,14-7,13."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002841/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 2841"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Jämtlands och Härjedalens handlingar, 1569:8:2. 1rv Nm 15,3-16,4."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "2841"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Jämtlands och Härjedalens handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1569:8:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Nm 15,3-16,4."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002843/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 2843"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Jämtlands och Härjedalens handlingar, 1569:8:4. 1rv Nm 4,27-5,15."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "2843"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Jämtlands och Härjedalens handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1569:8:4"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Nm 4,27-5,15."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007296/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 7296"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Lokala tullräkenskaper, 335:I 1585. 1r-2v Ez 34,11-36,22."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "7296"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Lokala tullräkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "335:I 1585"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Ez 34,11-36,22."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007810/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 7810"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Varuhus och handling, 40:3 Stockholm 1569. 1rv Is 55,13-57,16."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "7810"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Varuhus och handling"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "40:3 Stockholm 1569"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Is 55,13-57,16."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007820/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 7820"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Varuhus och handling, 45:4 Stockholm 1578. 1rv Is 66,23-66,24; Ier prologus (wie in der Vulgata); Ier 1,1-1,3."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "7820"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Varuhus och handling"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "45:4 Stockholm 1578"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Is 66,23-66,24; Ier prologus (wie in der Vulgata); Ier 1,1-1,3."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007966/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 7966"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Provianträkenskaper, 18:14 Reval 1562. 1rv I Mcc 12,41-13,20."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "7966"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Provianträkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "18:14 Reval 1562"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv I Mcc 12,41-13,20."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008093/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 8093"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Baltiska fogderäkenskaper, 20:2 F 365 Reval 1563. 1rv Prologus in Malachim, expl. alienos coluerunt significant, STEGMÜLLER, RB 543; Mal 1,1-2,4; 2rv I Mcc 4,45-5,14."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8093"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Baltiska fogderäkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "20:2 F 365 Reval 1563"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Prologus in Malachim, expl. alienos coluerunt significant, STEGMÜLLER, RB 543; Mal 1,1-2,4; 2rv I Mcc 4,45-5,14."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008103/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 8103"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Baltiska fogderäkenskaper, 26:1 F 368 Jagowall 1565. 1rv Ion 1,5 (Beginn in Fr 8431, 1v) -3,9; 2rv Prol. Sophon.? (nicht identifiziert); So 1,1-2,3."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8103"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Baltiska fogderäkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "26:1 F 368 Jagowall 1565"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Ion 1,5 (Beginn in Fr 8431, 1v) -3,9; 2rv Prol. Sophon.? (nicht identifiziert); So 1,1-2,3."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008118/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 8118"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Baltiska fogderäkenskaper, 32:1 F 373 Kegel 1562. 1rv I Mcc 10,79-11,21; 2rv II Mcc 1,22-2,17."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8118"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Baltiska fogderäkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "32:1 F 373 Kegel 1562"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv I Mcc 10,79-11,21; 2rv II Mcc 1,22-2,17."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008120/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 8120"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Baltiska fogderäkenskaper, 33 F 373 Kegel 1564. 1rv I Mcc 3,10-40."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8120"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Baltiska fogderäkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "33 F 373 Kegel 1564"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv I Mcc 3,10-40."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008122/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 8122"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Baltiska fogderäkenskaper, 35 F 373 Kegel 1566. 1rv Prol. I Mcc Stegmüller: 547; 553 >alia epistula< Reverentissimo et omni caritatis officio dignissimo Geroldo...memini me in palacio Vangionum...nostri memorem conservare dignetur; 551 >Incipit prologus<; I Mcc 1,1-3."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8122"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Baltiska fogderäkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "35 F 373 Kegel 1566"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Prol. I Mcc Stegmüller: 547; 553 >alia epistula< Reverentissimo et omni caritatis officio dignissimo Geroldo...memini me in palacio Vangionum...nostri memorem conservare dignetur; 551 >Incipit prologus<; I Mcc 1,1-3."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008125/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 8125"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Baltiska fogderäkenskaper, 38 F 373 Kegel 1562. 1r-2v I Mcc 7,24-8,32."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8125"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Baltiska fogderäkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "38 F 373 Kegel 1562"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v I Mcc 7,24-8,32."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008134/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 8134"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Baltiska fogderäkenskaper, 47:2 F 374 Ruil 1563. 1rv I Mcc 1,3-38; 2rv I Mcc 2,41-10."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8134"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Baltiska fogderäkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "47:2 F 374 Ruil 1563"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv I Mcc 1,3-38; 2rv I Mcc 2,41-10."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008147/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 8147"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Baltiska fogderäkenskaper, 54 F 375 Padis 1562. 1r-2v II Mcc 5,24-7,17."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8147"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Baltiska fogderäkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "54 F 375 Padis 1562"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v II Mcc 5,24-7,17."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008162/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 8162"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Baltiska fogderäkenskaper, 64:3 F 376 Hapsal 1565-1566. 1rv Ioel 2,2-2,16."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8162"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Baltiska fogderäkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "64:3 F 376 Hapsal 1565-1566"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Ioel 2,2-2,16."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008169/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 8169"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Baltiska fogderäkenskaper, 68:1 F 376 Hapsal 1588. 1rv Act 19,14-20,7."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8169"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Baltiska fogderäkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "68:1 F 376 Hapsal 1588"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Act 19,14-20,7."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008183/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 8183"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Baltiska fogderäkenskaper, 76:1 F 382 Dagö 1564. 1rv Za 4,12-7,1."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8183"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Baltiska fogderäkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "76:1 F 382 Dagö 1564"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Za 4,12-7,1."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008430/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 8430"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Östersjöprovinsernas räkenskaper, 120:1 Reval 1565. 1rv Os 14,10; Ioel Prolog STEGMÜLLER 511; >alius prologus< STEGMÜLLER 510."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8430"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Östersjöprovinsernas räkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "120:1 Reval 1565"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Os 14,10; Ioel Prolog STEGMÜLLER 511; >alius prologus< STEGMÜLLER 510."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008431/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 8431"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Östersjöprovinsernas räkenskaper, 120:2 Reval 1565. 1rv Abd 18-21; Ion Prolog STEGMÜLLER 524; >alius prologus< STEGMÜLLER 521; Ion 1,1-5 (Fortsetzung in Fr 8103, 1r) ."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8431"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Östersjöprovinsernas räkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "120:2 Reval 1565"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Abd 18-21; Ion Prolog STEGMÜLLER 524; >alius prologus< STEGMÜLLER 521; Ion 1,1-5 (Fortsetzung in Fr 8103, 1r) ."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008607/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 8607"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Skeppsgårdshandlingar, 15:1 1566. 1rv Dn 3,4-19."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8607"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Skeppsgårdshandlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15:1 1566"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Dn 3,4-19."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008610/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 8610"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Skeppsgårdshandlingar, 18:2 1567. 1rv Dn 9,7-10,3."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8610"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Skeppsgårdshandlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "18:2 1567"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Dn 9,7-10,3."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008613/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 8613"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Skeppsgårdshandlingar, 20:1 1568. 1rv Dn 4,32-5,18."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8613"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Skeppsgårdshandlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "20:1 1568"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Dn 4,32-5,18."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008624/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 8624"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Skeppsgårdshandlingar, 23:2 1569. 1rv Dn 5,18-6,13"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8624"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Skeppsgårdshandlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "23:2 1569"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Dn 5,18-6,13"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008626/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 8626"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Skeppsgårdshandlingar, 24:1 1570. 1rv Dn 6,13-7,9."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8626"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Skeppsgårdshandlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "24:1 1570"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Dn 6,13-7,9."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008866/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 8866"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Köpsilverlängder 1573, 1:4 Uppland 1573. 1rv Is 59,7-60,15."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8866"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Köpsilverlängder 1573"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1:4 Uppland 1573"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Is 59,7-60,15."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008998/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 8998"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Löningsregister, 2:3 Hovet 1576. 1rv Mi 5,8-7,6."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8998"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Löningsregister"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "2:3 Hovet 1576"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Mi 5,8-7,6."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009595/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 9595"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Strödda kamerala handlingar, 47:4 1582-1583. 1rv Ez 37,12-38,11."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "9595"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Strödda kamerala handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "47:4 1582-1583"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Ez 37,12-38,11."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010023/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 10023"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Bergsbruk, 124:3 Södermanland 1596. 1rv Eph 2,10-4,9."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "10023"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Bergsbruk"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "124:3 Södermanland 1596"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Eph 2,10-4,9."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010385/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 10385"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Finska cameralia, 53:4 1589-1590. 1rv Gal 3,13-4,27."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "10385"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Finska cameralia"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "53:4 1589-1590"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Gal 3,13-4,27."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010490/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 10490"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Myntväsen, 2:6 1570-1572. 1rv Is 60,15-62,9."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "10490"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Myntväsen"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "2:6 1570-1572"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Is 60,15-62,9."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010654/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 10654"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Militieräkenskaper, 1568:7. 1rv Is 33,6-34,11."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "10654"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Militieräkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1568:7"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KrA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Is 33,6-34,11."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010726/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 400 – signatur 10726"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Militieräkenskaper, 1582:35 Finland. 1rv Ez 32,3-32,27."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "10726"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Militieräkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1582:35 Finland"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KrA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Ez 32,3-32,27."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2845 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://byabbe.se/codicum-static-iiif-playground/wip-collections/codex916_collection.json",
+  "type": "Collection",
+  "label": {
+    "sv": [
+      "Codex 916 – Breviarium (fragment, Riksarkivet)"
+    ]
+  },
+  "summary": {
+    "sv": [
+      "32 fragment av Codex 916 (Breviarium), 14. Jh.."
+    ]
+  },
+  "requiredStatement": {
+    "label": {
+      "sv": [
+        "Källa"
+      ]
+    },
+    "value": {
+      "sv": [
+        "Riksarkivet (Sverige)"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006442/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6442"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1600:2:2. 1r-2v Proprium de tempore: 1rv Sabb. p. pass. - Dom. in palmis hy AH 50, Nr. 67 (nur Incipit ohne Notation); 2rv Fer.V in cena dni."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6442"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1600:2:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: 1rv Sabb. p. pass. - Dom. in palmis hy AH 50, Nr. 67 (nur Incipit ohne Notation); 2rv Fer.V in cena dni."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006443/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6443"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1600:2:3. 1r-2v Proprium de tempore; Proprium de sanctis: 1rv Sabb. sancto; 2rv (nicht fortlaufender Text) Sabb. sancto; Andreae."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6443"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1600:2:3"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore; Proprium de sanctis: 1rv Sabb. sancto; 2rv (nicht fortlaufender Text) Sabb. sancto; Andreae."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006444/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6444"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1600:2:4. 1r-2v Proprium de tempore: 1rv Dom. in passione hy AH 50, Nr. 67 (nur Incipit ohne Notation); hy AH 50, Nr. 66 (nur Incipit ohne Notation); 2rv Fer.V p. pass. - Fer.VI p. pass."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6444"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1600:2:4"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: 1rv Dom. in passione hy AH 50, Nr. 67 (nur Incipit ohne Notation); hy AH 50, Nr. 66 (nur Incipit ohne Notation); 2rv Fer.V p. pass. - Fer.VI p. pass."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006499/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6499"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1601:4:2. 1r-2v Proprium de tempore: Dom.IIII in XL - Fer.III in XL [4]."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6499"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1601:4:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: Dom.IIII in XL - Fer.III in XL [4]."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006500/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6500"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1601:4:3. 1r-2v Proprium de tempore: Fer.IIII adv [4] - Nativitas dni vig."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6500"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1601:4:3"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: Fer.IIII adv [4] - Nativitas dni vig."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006576/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6576"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1602:13:2. 1r-2v Proprium de sanctis: Iohannis ev.; Innocentium martyrum."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6576"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1602:13:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de sanctis: Iohannis ev.; Innocentium martyrum."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006643/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6643"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1603:21. 1r-2v Proprium de tempore: Dom.III in XL."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6643"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1603:21"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: Dom.III in XL."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006692/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6692"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1604:16:1. 1rv Proprium de tempore: Sabb. in XL [1] - Dom.II in XL."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6692"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1604:16:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Proprium de tempore: Sabb. in XL [1] - Dom.II in XL."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006693/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6693"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1604:16:2. 1rv Proprium de tempore: Epiphania."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6693"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1604:16:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Proprium de tempore: Epiphania."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006694/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6694"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1604:16:3. 1r-2v Proprium de tempore: 1rv Dom.III in XL hy (nur Inicipit ohne Notation) AH 51, Nr. 54; 2rv Fer.II in XL [3] - Fer.IIII in XL [3]."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6694"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1604:16:3"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: 1rv Dom.III in XL hy (nur Inicipit ohne Notation) AH 51, Nr. 54; 2rv Fer.II in XL [3] - Fer.IIII in XL [3]."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006720/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6720"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1604:22. 1rv Proprium de sanctis: Iohannis ev."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6720"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1604:22"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Proprium de sanctis: Iohannis ev."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006763/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6763"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1605:17:1. 1rv Proprium de tempore: Epiphania."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6763"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1605:17:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Proprium de tempore: Epiphania."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006764/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6764"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1605:17:2. 1rv Proprium de tempore: Dom. in XL."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6764"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1605:17:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Proprium de tempore: Dom. in XL."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006765/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6765"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1605:17:3. 1rv Proprium de tempore: Fer.II in XL [1] - Fer.III in XL [1] >Dominica< (sic!)."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6765"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1605:17:3"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Proprium de tempore: Fer.II in XL [1] - Fer.III in XL [1] >Dominica< (sic!)."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006815/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6815"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1606:15:1. 1rv Proprium de tempore: Dom.I in XL - Fer.II in XL [1]."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6815"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1606:15:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Proprium de tempore: Dom.I in XL - Fer.II in XL [1]."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006816/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6816"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1606:15:2. 1rv Proprium de tempore: Fer.V in XL [1] - Sabb. in XL [1]."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6816"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1606:15:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Proprium de tempore: Fer.V in XL [1] - Sabb. in XL [1]."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006837/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6837"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1607:10:3. 1r-2v Proprium de tempore: 1rv Epiphania hy (nur Incipit ohne Notation) AH 27, Nr. 6, AH 50, Nr. 71; 2rv Epiphania hy (nur Incipit ohne Notation) AH 50, Nr. 53 div. 8 - Hebd. infra oct. Eipiph.."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6837"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1607:10:3"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: 1rv Epiphania hy (nur Incipit ohne Notation) AH 27, Nr. 6, AH 50, Nr. 71; 2rv Epiphania hy (nur Incipit ohne Notation) AH 50, Nr. 53 div. 8 - Hebd. infra oct. Eipiph.."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006857/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6857"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1607:22:1. 1r-2v Proprium de tempore: 1rv Dom. infra oct. epiph. ev Lc 2,42; 2rv Dom.II p. epiph."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6857"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1607:22:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: 1rv Dom. infra oct. epiph. ev Lc 2,42; 2rv Dom.II p. epiph."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006875/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6875"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1608:9:2. 1rv Proprium de tempore: Dom. in L."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6875"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1608:9:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Proprium de tempore: Dom. in L."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006876/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6876"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1608:9:3. 1rv Proprium de tempore: Dom. in XL."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6876"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1608:9:3"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Proprium de tempore: Dom. in XL."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006921/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6921"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1609:9:2. 1r-2v Proprium de tempore: 1rv Hebd. p. epiph. [2] - Dom.III p. epiph.; 2rv Hebd. p. epiph. [3] - Dom.IIII p. epiph."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6921"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1609:9:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: 1rv Hebd. p. epiph. [2] - Dom.III p. epiph.; 2rv Hebd. p. epiph. [3] - Dom.IIII p. epiph."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006922/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6922"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1609:9:3. 1r-2v Proprium de tempore: Dom. in XL."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6922"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1609:9:3"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: Dom. in XL."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006955/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6955"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1610:9:1. 1rv Proprium de tempore: Dom. in LXX."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6955"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1610:9:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Proprium de tempore: Dom. in LXX."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006956/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6956"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1610:9:2. 1r-2v Proprium de tempore: 1rv Dom.III p. oct. epiph. ? Lesung II Cor 1,2-3,1; 2rv Ebd. 5 p. oct. epiph. ? I Th 2,3-4,10."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6956"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1610:9:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: 1rv Dom.III p. oct. epiph. ? Lesung II Cor 1,2-3,1; 2rv Ebd. 5 p. oct. epiph. ? I Th 2,3-4,10."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006957/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6957"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1610:9:3. 1r-2v Proprium de tempore: 1rv Hebd. in LXX? Gn 5,19-?; 2rv Dom. in LX;"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6957"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1610:9:3"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: 1rv Hebd. in LXX? Gn 5,19-?; 2rv Dom. in LX;"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006994/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6994"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1611:4:2. 1r-2v Proprium de tempore: Dom.LX - Fer.IIII in LX Lesungen Gn 7,17-9,15."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6994"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1611:4:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: Dom.LX - Fer.IIII in LX Lesungen Gn 7,17-9,15."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006995/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 6995"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1611:4:3. 1r-3v Proprium de tempore: Dom. in LX - Sabb. in LX."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6995"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1611:4:3"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-3v Proprium de tempore: Dom. in LX - Sabb. in LX."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007041/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 7041"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1612:16:2. 1r-2v Proprium de tempore: 1rv Nativitas dni Lesung Hbr 1,1-3,5; 2rv Dom.V p. epiph."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "7041"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1612:16:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: 1rv Nativitas dni Lesung Hbr 1,1-3,5; 2rv Dom.V p. epiph."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007042/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 7042"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1612:16:3. 1r-2v Proprium de tempore: 1rv Dom. in LXX - Hebd. in LXX; 2rv Dom. in LX."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "7042"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1612:16:3"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: 1rv Dom. in LXX - Hebd. in LXX; 2rv Dom. in LX."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009281/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 9281"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Fogdarnas förslag, 15:17 Småland 1614. 1r-2v Proprium de tempore: 1rv Fer.V in XL [1]; 2rv Dom.III in XL."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "9281"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Fogdarnas förslag"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15:17 Småland 1614"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: 1rv Fer.V in XL [1]; 2rv Dom.III in XL."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010695/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 10695"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Militieräkenskaper, 1577:12:2 Småland. 1rv Proprium de tempore: Dom.II epiph."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "10695"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Militieräkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1577:12:2 Småland"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KrA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Proprium de tempore: Dom.II epiph."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010796/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 916 – signatur 10796"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Militieräkenskaper, 1600:5 Småland. 1rv Proprium de tempore: Fer.IIII in XL [4] - Fer.V in XL [4]."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "10796"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Militieräkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1600:5 Småland"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KrA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Proprium de tempore: Fer.IIII in XL [4] - Fer.V in XL [4]."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

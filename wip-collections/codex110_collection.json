@@ -1,0 +1,2493 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://byabbe.se/codicum-static-iiif-playground/wip-collections/codex110_collection.json",
+  "type": "Collection",
+  "label": {
+    "sv": [
+      "Codex 110 – Lectionarium officii (fragment, Riksarkivet)"
+    ]
+  },
+  "summary": {
+    "sv": [
+      "28 fragment av Codex 110 (Lectionarium officii), 14. Jh.."
+    ]
+  },
+  "requiredStatement": {
+    "label": {
+      "sv": [
+        "Källa"
+      ]
+    },
+    "value": {
+      "sv": [
+        "Riksarkivet (Sverige)"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000683/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 683"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Östergötlands handlingar, 1603:16:1. 1r-2v Proprium de sanctis, Lesungen und Gebete: 1rv Antonii abbatis; 2rv Priscae: Lesungen mit einem Gebete; Marii et Marthae, Audif., Abac.: Lesungen mit einem Gebete"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "683"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Östergötlands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1603:16:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de sanctis, Lesungen und Gebete: 1rv Antonii abbatis; 2rv Priscae: Lesungen mit einem Gebete; Marii et Marthae, Audif., Abac.: Lesungen mit einem Gebete"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000703/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 703"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Östergötlands handlingar, 1604:18:1. 1r-2v Proprium de sanctis: Mariae conceptio?: 1r---Nam quid est...2r...quod illa non potuit ex sua. Bernardus Claraevallensis, Homiliae super \"Missus est\", hom. 1, Bernardi opera ed. J. Leclerq et H.M. Rochais, 1966, Bd. 4, S. 15-18; 2rv Thomae >In natali sancti thomae apostoli< Lesungen und Gebete."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "703"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Östergötlands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1604:18:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de sanctis: Mariae conceptio?: 1r---Nam quid est...2r...quod illa non potuit ex sua. Bernardus Claraevallensis, Homiliae super \"Missus est\", hom. 1, Bernardi opera ed. J. Leclerq et H.M. Rochais, 1966, Bd. 4, S. 15-18; 2rv Thomae >In natali sancti thomae apostoli< Lesungen und Gebete."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002806/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 2806"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Ångermanlands handlingar, 1601:9:4. 1r-2v Proprium de sanctis: 1rv Thomae apo.; 2rv Mariae annuntiatio."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "2806"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Ångermanlands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1601:9:4"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de sanctis: 1rv Thomae apo.; 2rv Mariae annuntiatio."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006332/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6332"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1597:14:1. 1r-2v Proprium de sanctis: 1rv Andreae; 2rv Nicolai; Andreae oct.: Lesungen mit einem Gebet."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6332"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1597:14:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de sanctis: 1rv Andreae; 2rv Nicolai; Andreae oct.: Lesungen mit einem Gebet."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006333/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6333"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1597:14:2. 1r-2v Proprium de sanctis: 1rv Andreae; 2rv Nicolai."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6333"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1597:14:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de sanctis: 1rv Andreae; 2rv Nicolai."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006334/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6334"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1597:14:3. 1r-2v Proprium de sanctis: 1rv Silvestri; Pauli primi eremite: 1.-3. Lesung mit einem Gebet; 2rv Agnetis; Vincentii: Lesungen mit einem Gebet."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6334"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1597:14:3"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de sanctis: 1rv Silvestri; Pauli primi eremite: 1.-3. Lesung mit einem Gebet; 2rv Agnetis; Vincentii: Lesungen mit einem Gebet."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006348/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6348"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1598:4:1. 1r-2v Proprium de sanctis: 1rv Andreae vig.; Saturnini commem.; Andreae; 2rv Andreae oct.; Luciae."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6348"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1598:4:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de sanctis: 1rv Andreae vig.; Saturnini commem.; Andreae; 2rv Andreae oct.; Luciae."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006353/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6353"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1598:4:6. 1r-2v Proprium de sanctis: 1rv Andreae; Nicolai; 2rv Nicolai."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6353"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1598:4:6"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de sanctis: 1rv Andreae; Nicolai; 2rv Nicolai."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006429/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6429"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1599:16:3. 1r-2v Proprium de sanctis: Nicolai Lesungen aus Passio sancti Nicolai, Ed. MOMBRITIUS, Bd. 2, S. 299, l. 24 - S. 300, l. 50; S. 302, l. 35 - S. 303, l. 1; S. 301, l. 21 - 49."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6429"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1599:16:3"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de sanctis: Nicolai Lesungen aus Passio sancti Nicolai, Ed. MOMBRITIUS, Bd. 2, S. 299, l. 24 - S. 300, l. 50; S. 302, l. 35 - S. 303, l. 1; S. 301, l. 21 - 49."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006473/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6473"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1600:11:1. 1r-2v Proprium de tempore: 1rv Fer.V p. pass. - Dom. in palmis; 2rv Sabb. sancto ho Beda Venerabilis I, 7, Ed. CCSL 122, p. 225-232."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6473"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1600:11:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: 1rv Fer.V p. pass. - Dom. in palmis; 2rv Sabb. sancto ho Beda Venerabilis I, 7, Ed. CCSL 122, p. 225-232."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006474/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6474"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1600:12A:1. 1r-2v Proprium de tempore: 1rv Fer.II p. epiph [1?] 1 Cor 2,15 - Fer.V p. epiph. [1?]; Fer.VI in L - Dom. in XL."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6474"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1600:12A:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: 1rv Fer.II p. epiph [1?] 1 Cor 2,15 - Fer.V p. epiph. [1?]; Fer.VI in L - Dom. in XL."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006475/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6475"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1600:12A:2. 1r-2v Proprium de tempore: 1rv Fer.VI p. epiph. [2] - Dom.III p. epiph.; 2rv Dom.LXX - Fer.VI p. dom.LXX."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6475"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1600:12A:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: 1rv Fer.VI p. epiph. [2] - Dom.III p. epiph.; 2rv Dom.LXX - Fer.VI p. dom.LXX."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006476/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6476"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1600:12B:3. 1r-2v Proprium de tempore: 1rv Epiphania; 2rv Fer.II - Fer.V p. epiph. [2]."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6476"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1600:12B:3"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: 1rv Epiphania; 2rv Fer.II - Fer.V p. epiph. [2]."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006477/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6477"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1600:12B:4. 1r-2v Proprium de tempore: 1rv Fer.III p. epiph. - Fer.IIII p. epiph. ev Mt 3,13; 2rv Sabb. p. epiph. - Dom.II p. epiph. >Dominica prima post epiph.<."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6477"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1600:12B:4"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: 1rv Fer.III p. epiph. - Fer.IIII p. epiph. ev Mt 3,13; 2rv Sabb. p. epiph. - Dom.II p. epiph. >Dominica prima post epiph.<."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006495/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6495"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1601:3:1. 1r-2v Proprium de sanctis: 1rv Luciae; 2rv Silvestri."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6495"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1601:3:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de sanctis: 1rv Luciae; 2rv Silvestri."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006497/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6497"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1601:3:3. 1r-2v Proprium de sanctis: 1rv Pauli primi eremite; Hilarii et Remigii; Felicis presb.; 2rv Fabiani et Sebastiani; Agnetis."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6497"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1601:3:3"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de sanctis: 1rv Pauli primi eremite; Hilarii et Remigii; Felicis presb.; 2rv Fabiani et Sebastiani; Agnetis."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006503/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6503"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1601:6A:1. 1rv Proprium de tempore: Nativitas dni (Fortsetzung in Fr 6666, 1r) ; 2rv Proprium de sanctis: Iohannis ev. (Beginn in Fr 6666, 2v)."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6503"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1601:6A:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Proprium de tempore: Nativitas dni (Fortsetzung in Fr 6666, 1r) ; 2rv Proprium de sanctis: Iohannis ev. (Beginn in Fr 6666, 2v)."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006504/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6504"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1601:6A:2. 1r-2v Proprium de tempore: Fer.IIII p. epiph. [3] - Dom.IIII p. epiph."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6504"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1601:6A:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: Fer.IIII p. epiph. [3] - Dom.IIII p. epiph."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006505/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6505"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1601:6B:3. 1r-4v Proprium de tempore: 1rv Fer.IIII q.t. adv. - Fer.VI q.t. adv.; 2rv Fer.IIII adv. [4] - Fer.V adv. [4]; 3rv Dom.II p. epih. - Fer.II p. dom.II p. epiph. 3r: ---baptizati estis [Baptizantem] et Stephane do[mum caeterum nescio]...3v...si [enim cognovissent] numquam [Dominum gloriae crucifixis]sent sed sicut---HIERONYMUS, Epistola Pauli ad Corinthios I. Ed. PL 29, 745-746; 4rv Dom. in LX? - Fer.II p. dom. in LX?: 4rv Gn 6,17-724."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6505"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1601:6B:3"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-4v Proprium de tempore: 1rv Fer.IIII q.t. adv. - Fer.VI q.t. adv.; 2rv Fer.IIII adv. [4] - Fer.V adv. [4]; 3rv Dom.II p. epih. - Fer.II p. dom.II p. epiph. 3r: ---baptizati estis [Baptizantem] et Stephane do[mum caeterum nescio]...3v...si [enim cognovissent] numquam [Dominum gloriae crucifixis]sent sed sicut---HIERONYMUS, Epistola Pauli ad Corinthios I. Ed. PL 29, 745-746; 4rv Dom. in LX? - Fer.II p. dom. in LX?: 4rv Gn 6,17-724."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006506/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6506"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1601:6B:4. 1rv Proprium de tempore: Dom.IIII adv."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6506"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1601:6B:4"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Proprium de tempore: Dom.IIII adv."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006549/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6549"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1602:2:2. 1r-2v Proprium de tempore mit eingeschobenen Festen aus dem Proprium de sanctis (Weihnachtszeit): Nativitas dni, 1r Spalte 2: >Sermo Fulentii episcopi< Hodie fratres karissimi Christus natus est nos renati...Grégoire 434, 21; 2rv Circumcisio; Stephani oct."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6549"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1602:2:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore mit eingeschobenen Festen aus dem Proprium de sanctis (Weihnachtszeit): Nativitas dni, 1r Spalte 2: >Sermo Fulentii episcopi< Hodie fratres karissimi Christus natus est nos renati...Grégoire 434, 21; 2rv Circumcisio; Stephani oct."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006550/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6550"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1602:2:3. 1r-2v Proprium de sanctis: Iohannis evang. oct.; Innocentium martyrum oct."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6550"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1602:2:3"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de sanctis: Iohannis evang. oct.; Innocentium martyrum oct."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006552/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6552"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1602:2:4. 1r-2v Proprium de tempore mit eingeschobenen Festen aus dem Proprium de sanctis (Weihnachtszeit): Nativitas dni; Stephani."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6552"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1602:2:4"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore mit eingeschobenen Festen aus dem Proprium de sanctis (Weihnachtszeit): Nativitas dni; Stephani."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006592/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6592"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1602:18. 1r-2v Proprium de tempore: 1rv Dom. in palmis; 2rv Fer.VI p. palmas [parasceve] - Sabb. sancto."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6592"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1602:18"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: 1rv Dom. in palmis; 2rv Fer.VI p. palmas [parasceve] - Sabb. sancto."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006625/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6625"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1603:14A:1. 1r-2v Proprium de tempore mit eingeschobenen Festen aus dem Proprium de sanctis (Weihnachtszeit): 1rv Nativitas dni; 2rv Stephani."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6625"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1603:14A:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore mit eingeschobenen Festen aus dem Proprium de sanctis (Weihnachtszeit): 1rv Nativitas dni; 2rv Stephani."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006626/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6626"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1603:14A:2. 1r-2v Proprium de tempore: 1rv Epiphania ho Grégoire 440, Nr. 54; 2rv Fer.V p. dom.I p. epiph. - Dom.II p. epiph."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6626"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1603:14A:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore: 1rv Epiphania ho Grégoire 440, Nr. 54; 2rv Fer.V p. dom.I p. epiph. - Dom.II p. epiph."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006666/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 6666"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1604:8A:2. 1r-2v Proprium de tempore mit eingeschobenen Festen aus dem Proprium de sanctis (Weihnachtszeit): 1rv Nativitas dni (Beginn in Fr 6503, 1v) ev Lc 2,1 ho Gregorius Magnus, homiliarum XL libri duo in evangelia, lib.1, ho VIII, Ed. PL 76, 1103-1105; 2rv Stephani; Iohannis evang. (Fortsetzung in Fr 6503, 2r)."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6666"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1604:8A:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Proprium de tempore mit eingeschobenen Festen aus dem Proprium de sanctis (Weihnachtszeit): 1rv Nativitas dni (Beginn in Fr 6503, 1v) ev Lc 2,1 ho Gregorius Magnus, homiliarum XL libri duo in evangelia, lib.1, ho VIII, Ed. PL 76, 1103-1105; 2rv Stephani; Iohannis evang. (Fortsetzung in Fr 6503, 2r)."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011150/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 110 – signatur 11150"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Skinnkammaren, 21:1 1601. 1-2v Proprium de sanctis: 1rv Felicis presb.; Mauri; Marcelli; 2rv Fabiani et Sebastiani."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "11150"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Skinnkammaren"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "21:1 1601"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "SlA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1-2v Proprium de sanctis: 1rv Felicis presb.; Mauri; Marcelli; 2rv Fabiani et Sebastiani."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2405 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://byabbe.se/codicum-static-iiif-playground/wip-collections/codex144_collection.json",
+  "type": "Collection",
+  "label": {
+    "sv": [
+      "Codex 144 – Sermones de tempore (fragment, Riksarkivet)"
+    ]
+  },
+  "summary": {
+    "sv": [
+      "27 fragment av Codex 144 (Sermones de tempore), 14. Jh.."
+    ]
+  },
+  "requiredStatement": {
+    "label": {
+      "sv": [
+        "Källa"
+      ]
+    },
+    "value": {
+      "sv": [
+        "Riksarkivet (Sverige)"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000951/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 951"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Varuhus och handling, 77:2 Norrköping 1560. Irv ?; IIr [Ier. 2,11. Manifestavit se Iesus ad mare Tiberiadis. - Dominus noster Iesus Christus post resurrectionem suam adhuc in terris conversari voluit]...piscem assum cum pane angelorum in eterna refectione manducare valeamus. Schneyer, Rep. 3, S. 186, Nr. 87; >Dominica in octaba paschae thema sumptum de introito missae. ex epistola Petri canonica.< I Pt 2,2 Dominus noster resurgendo vetustatem mortalitatis et pene deposuit...Schneyer, Rep. 3, S. 186, Nr. 88.||"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "951"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Varuhus och handling"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "77:2 Norrköping 1560"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Irv ?; IIr [Ier. 2,11. Manifestavit se Iesus ad mare Tiberiadis. - Dominus noster Iesus Christus post resurrectionem suam adhuc in terris conversari voluit]...piscem assum cum pane angelorum in eterna refectione manducare valeamus. Schneyer, Rep. 3, S. 186, Nr. 87; >Dominica in octaba paschae thema sumptum de introito missae. ex epistola Petri canonica.< I Pt 2,2 Dominus noster resurgendo vetustatem mortalitatis et pene deposuit...Schneyer, Rep. 3, S. 186, Nr. 88.||"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000954/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 954"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Varuhus och handling, 77:5 Norrköping 1560. Begriffe im Text: Irv panis angelorum; lac; baptismum. IIr (Mitte) Concupiscamus igitur lac divine gratie. cum butyro caritatis de quo dicitur venite emite absque argento at absque ulla commutatione vinum et lac.||Vgl. Fr 951, IIr zu I Pt 2,2."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "954"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Varuhus och handling"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "77:5 Norrköping 1560"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Begriffe im Text: Irv panis angelorum; lac; baptismum. IIr (Mitte) Concupiscamus igitur lac divine gratie. cum butyro caritatis de quo dicitur venite emite absque argento at absque ulla commutatione vinum et lac.||Vgl. Fr 951, IIr zu I Pt 2,2."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002529/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 2529"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Gästriklands handlingar, 1560:7:1. I rv Fer.VI p. palmas [parasceve]...tantae victoriae triumpho. SCHNEYER, Rep. 3, S. 185, Nr. 78; >Eodem die thema sumptum de lectione exodi< Mensis iste vobis principium mensium primus erit in mensibus anni (Ex 12,2) Mense marcio mundus creatus est... SCHNEYER, Rep. 3, S. 185, Nr. 79; IIrv Fer.VI p. palmas? Die Predigt nicht identifiziert. |"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "2529"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Gästriklands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1560:7:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "I rv Fer.VI p. palmas [parasceve]...tantae victoriae triumpho. SCHNEYER, Rep. 3, S. 185, Nr. 78; >Eodem die thema sumptum de lectione exodi< Mensis iste vobis principium mensium primus erit in mensibus anni (Ex 12,2) Mense marcio mundus creatus est... SCHNEYER, Rep. 3, S. 185, Nr. 79; IIrv Fer.VI p. palmas? Die Predigt nicht identifiziert. |"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004016/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 4016"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Västmanlands handlingar, 1560:19A:1. 1rv Pent. vig.? zu Io 14,15; 2rv Pent.:...de miseria [ad aeternam beatitudi]nem nos perd[ucit]. SCHNEYER 3, S. 188, Nr. 114. Dum [complerentur dies Pentecostes] (Act 2,1) - [Quia de spiritu sancto hodie] locuturi s[umus]...SCHNEYER 3, S. 188, Nr. 115."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "4016"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Västmanlands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1560:19A:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Pent. vig.? zu Io 14,15; 2rv Pent.:...de miseria [ad aeternam beatitudi]nem nos perd[ucit]. SCHNEYER 3, S. 188, Nr. 114. Dum [complerentur dies Pentecostes] (Act 2,1) - [Quia de spiritu sancto hodie] locuturi s[umus]...SCHNEYER 3, S. 188, Nr. 115."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004018/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 4018"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Västmanlands handlingar, 1560:19A:2. 1rv Pent. vig. >In vigilia pentecostes the---evangelio secundu[m]---< Si diligitis me m[andata mea servate]et ego rogabo patrem et a[lium] --- Io 14,15...?... In Ecclesiastico sapiens---ior natu---; 2rv Pent.?"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "4018"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Västmanlands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1560:19A:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Pent. vig. >In vigilia pentecostes the---evangelio secundu[m]---< Si diligitis me m[andata mea servate]et ego rogabo patrem et a[lium] --- Io 14,15...?... In Ecclesiastico sapiens---ior natu---; 2rv Pent.?"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005143/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 5143"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Lokala tullräkenskaper, 451:III Nyköping 1560. Irv De mandatis: 1r >De primo mandato< Quorum primum est de cultu unius dei ut non adoret homo deus alienos Si...; IIr: >De circumstanciis peccatorum< Circumstancie vero attenduntur In loco In tempore In numero In persona secundum erateni scienciam gradum sexum ordinem....||"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "5143"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Lokala tullräkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "451:III Nyköping 1560"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Irv De mandatis: 1r >De primo mandato< Quorum primum est de cultu unius dei ut non adoret homo deus alienos Si...; IIr: >De circumstanciis peccatorum< Circumstancie vero attenduntur In loco In tempore In numero In persona secundum erateni scienciam gradum sexum ordinem....||"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 5465"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1559:8:1. IIr, Spalte 1: >quare crux navicula comparatur< am Rand...Sicut autem magna navi dissoluta ad modicam naviculam que barga dicitur...||"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "5465"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1559:8:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "IIr, Spalte 1: >quare crux navicula comparatur< am Rand...Sicut autem magna navi dissoluta ad modicam naviculam que barga dicitur...||"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005515/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 5515"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1560:3:1. IIv, Spalte 1 (am Rand >quare per aliam hostiam generis humani redimi non potuit<)...alio enim modo salvare nos potuit sed non alio modo neque per aliam hostiam redimere (am Rand >quare per angelum homo redimi non potuit< ) cum non factus sit homo ut esset socius angelorum et equalis angelis dei...||"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "5515"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1560:3:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "IIv, Spalte 1 (am Rand >quare per aliam hostiam generis humani redimi non potuit<)...alio enim modo salvare nos potuit sed non alio modo neque per aliam hostiam redimere (am Rand >quare per angelum homo redimi non potuit< ) cum non factus sit homo ut esset socius angelorum et equalis angelis dei...||"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005518/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 5518"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1560:5:1. IIr, Spalte 1 oben: >LXVII incommodum< (am Rand)...facit et talpam que ceca fodit in terram per avaritiam unde et in Leviticus inter miranda animalia reputatur et a domino reprobatur >LXVIII incommodum< (am Rand) facit lepusculum per mundanum timorem unde dominus nolite timere nolite timere eos qui occidunt corpus...|"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "5518"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1560:5:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "IIr, Spalte 1 oben: >LXVII incommodum< (am Rand)...facit et talpam que ceca fodit in terram per avaritiam unde et in Leviticus inter miranda animalia reputatur et a domino reprobatur >LXVIII incommodum< (am Rand) facit lepusculum per mundanum timorem unde dominus nolite timere nolite timere eos qui occidunt corpus...|"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005522/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 5522"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1560:8:1. IIr, Spalte 2, unten: >expositio th---< (am Rand, teilweiese beschnitten)...Omne datum optimum et omne donum perfectum dessum (?) est Datum dicit quantum ad naturalia Donum quantum ad gratuita...||"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "5522"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1560:8:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "IIr, Spalte 2, unten: >expositio th---< (am Rand, teilweiese beschnitten)...Omne datum optimum et omne donum perfectum dessum (?) est Datum dicit quantum ad naturalia Donum quantum ad gratuita...||"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005526/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 5526"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1560:11:1. IIr, Spalte 1, oben: (am Rand >de multiplici virtute cenaculi et verbi dei<)...In hoc cenaculo suscitatur filius vidue a vero helyseo sicut scriptum est venit hora quum mortui audient vocem filii dei et qui audierint vivent...|"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "5526"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1560:11:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "IIr, Spalte 1, oben: (am Rand >de multiplici virtute cenaculi et verbi dei<)...In hoc cenaculo suscitatur filius vidue a vero helyseo sicut scriptum est venit hora quum mortui audient vocem filii dei et qui audierint vivent...|"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005529/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 5529"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1560:12:1. IIr, Spalte 1, oben: (>XXXVI incommodum< am Rand)...peccatum bolismum inducit per...?...Est autem bolismus caninus appetitus...|"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "5529"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1560:12:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "IIr, Spalte 1, oben: (>XXXVI incommodum< am Rand)...peccatum bolismum inducit per...?...Est autem bolismus caninus appetitus...|"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005530/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 5530"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1560:12:2. IIr, Spalte 1, oben: (>CV incommodum< am Rand)...peccatum meritum bonorum operum tolllit unde in Parabolis...||"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "5530"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1560:12:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "IIr, Spalte 1, oben: (>CV incommodum< am Rand)...peccatum meritum bonorum operum tolllit unde in Parabolis...||"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005532/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 5532"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1560:16:1. Ir, Spalte 1, Mitte: >Dominica in ramis palmarum thema sumptum de psalmo< Domine ne longe facias auxilium tuum a me ad defensionem meam conspice libera me de ore leonis et a cornibus unicornium humilitatem meam (Ps 21,20 22) Ingrediente domino in sanctam civitatem hebreorum...Schneyer 3, S. 185, Nr. 72. ||"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "5532"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1560:16:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Ir, Spalte 1, Mitte: >Dominica in ramis palmarum thema sumptum de psalmo< Domine ne longe facias auxilium tuum a me ad defensionem meam conspice libera me de ore leonis et a cornibus unicornium humilitatem meam (Ps 21,20 22) Ingrediente domino in sanctam civitatem hebreorum...Schneyer 3, S. 185, Nr. 72. ||"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005536/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 5536"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1560:17:1. IIr, Spalte 1, Mitte: (am Rand >quid sit petere et querere et pulsare<)...Petite orando querite recte vivendo pulsare perserverando..."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "5536"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1560:17:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "IIr, Spalte 1, Mitte: (am Rand >quid sit petere et querere et pulsare<)...Petite orando querite recte vivendo pulsare perserverando..."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005545/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 5545"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1560:23:1. Iv, Spalte 1, Mitte: Dom.IIII in XL: >---end' (?) dominica thema sumptum de epistula ad Galathas< Scriptum est Quoniam Abraham duos filios habuit unum de anxilla et unum de libera (Gal 4,22) plures filios legimus Abraham habuisse De hiis tam duobus...Schneyer 3, S. 184, Nr. 67."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "5545"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1560:23:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Iv, Spalte 1, Mitte: Dom.IIII in XL: >---end' (?) dominica thema sumptum de epistula ad Galathas< Scriptum est Quoniam Abraham duos filios habuit unum de anxilla et unum de libera (Gal 4,22) plures filios legimus Abraham habuisse De hiis tam duobus...Schneyer 3, S. 184, Nr. 67."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005547/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 5547"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1560:25:1. IIr, Spalte 1, Mitte: >de absolutione malum< (am Rand)...propterea cotidie dicimus orantes dimitte nobis debita nostra..."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "5547"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1560:25:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "IIr, Spalte 1, Mitte: >de absolutione malum< (am Rand)...propterea cotidie dicimus orantes dimitte nobis debita nostra..."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005557/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 5557"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1560:31:1. IIr, Spalte 1, oben:...mirabilia operatus dum solo verbo cecos illuminavit surdis auditum reddidit claudis gressum mutis loquelam leprosos curavit mortuos suscitavit corpore..."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "5557"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1560:31:1"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "IIr, Spalte 1, oben:...mirabilia operatus dum solo verbo cecos illuminavit surdis auditum reddidit claudis gressum mutis loquelam leprosos curavit mortuos suscitavit corpore..."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005896/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 5896"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Smålands handlingar, 1570:20:2. 1r-2v zu Ps 95?|||2r Spalte 1 unten: Cantavit ergo dominus illis ad consolationem illorum canticum novum qui in cythara .VII. cordarum, quia prima fuit timoris."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "5896"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Smålands handlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1570:20:2"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v zu Ps 95?|||2r Spalte 1 unten: Cantavit ergo dominus illis ad consolationem illorum canticum novum qui in cythara .VII. cordarum, quia prima fuit timoris."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007353/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 7353"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Lokala tullräkenskaper, 438:X Öregrund 1560. IIr, Spalte 1, unten: >De quarto effectu ieiunii< Quartus est effectus ieiunii primum vitae eterne beati qui esuriunt et scitiunt (!) propter iusticiam in carne exercendam quoniam ipsi saturabuntur.."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "7353"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Lokala tullräkenskaper"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "438:X Öregrund 1560"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "IIr, Spalte 1, unten: >De quarto effectu ieiunii< Quartus est effectus ieiunii primum vitae eterne beati qui esuriunt et scitiunt (!) propter iusticiam in carne exercendam quoniam ipsi saturabuntur.."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007752/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 7752"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Varuhus och handling, 15:4 Stockholm 1556. 1rv Fer.III p. pent.?; Fer.III p. pent.? - Fer.IIII p. pent.|2v Spalte 2, unten:...ad quam nos perducere dignetur ipse qui est hostia et hostium dominus noster Ihesus Christus qui...amen >Fer.IIII thema sumptum de evang. secundum Iohannem< Nemo potest venire ad me nisi pater...(Io 6,44) Boves arabant et assine pascebantur..."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "7752"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Varuhus och handling"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "15:4 Stockholm 1556"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Fer.III p. pent.?; Fer.III p. pent.? - Fer.IIII p. pent.|2v Spalte 2, unten:...ad quam nos perducere dignetur ipse qui est hostia et hostium dominus noster Ihesus Christus qui...amen >Fer.IIII thema sumptum de evang. secundum Iohannem< Nemo potest venire ad me nisi pater...(Io 6,44) Boves arabant et assine pascebantur..."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007870/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 7870"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Varuhus och handling, 80:4 Kalmar 1559. Ir-IIv ? Text nicht identifiziert."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "7870"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Varuhus och handling"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "80:4 Kalmar 1559"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Ir-IIv ? Text nicht identifiziert."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007872/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 7872"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Varuhus och handling, 80:6 Kalmar 1560. 1rv Dom.II in XL: 1r Spalte 2, Mitte: >Eadem dominica thema sumptum de evangelio secundum Matheum< Egressus Ihesus secessit in partes Tyri...[Mt 15,21] Legitur in Genesi quod dominus fecit firmamentum in medio aquarum...; 2rv Dom.II in XL?: 2r Spalte 2, Mitte...ut edatis et bibatis in regno patris eius ipso prestante qui vivit et regnat per infinita secula secula seculorum amen; Dom.III in XL >Dominica III in XL thema sumptum de psalmo< Oculi mei semper ad dominum...[Ps 24,15] Priusquam dominus respiceret per incarnationem suam..."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "7872"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Varuhus och handling"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "80:6 Kalmar 1560"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1rv Dom.II in XL: 1r Spalte 2, Mitte: >Eadem dominica thema sumptum de evangelio secundum Matheum< Egressus Ihesus secessit in partes Tyri...[Mt 15,21] Legitur in Genesi quod dominus fecit firmamentum in medio aquarum...; 2rv Dom.II in XL?: 2r Spalte 2, Mitte...ut edatis et bibatis in regno patris eius ipso prestante qui vivit et regnat per infinita secula secula seculorum amen; Dom.III in XL >Dominica III in XL thema sumptum de psalmo< Oculi mei semper ad dominum...[Ps 24,15] Priusquam dominus respiceret per incarnationem suam..."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007873/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 7873"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Varuhus och handling, 80:7 1560 Kalmar. 1r-2v Dom.II in XL."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "7873"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Varuhus och handling"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "80:7 1560 Kalmar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Dom.II in XL."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008584/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 8584"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Skeppsgårdshandlingar, 6:2 Kalmar 1560. Ir-IIv Text nicht identifiziert.||(Ir Spalte 1 oben: ... cum aliis qui fuerunt in Christo. hic liber quasi VII sigillis signatus fuit. id est. VII misteriis de quibus obscure locuti sunt prophete ... zu Apoc ?)"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "8584"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Skeppsgårdshandlingar"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "6:2 Kalmar 1560"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "KA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Ir-IIv Text nicht identifiziert.||(Ir Spalte 1 oben: ... cum aliis qui fuerunt in Christo. hic liber quasi VII sigillis signatus fuit. id est. VII misteriis de quibus obscure locuti sunt prophete ... zu Apoc ?)"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011129/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 11129"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Skinnkammaren, 12:1 1560. 1r-2v Fer.VI p. palmas [parasceve]? 2r Spalte 1:...>§ qualiter a tertia morte eterne pene Christus< A morte [terti]a pene eterne liberavit nos morte sua sicut propheta ait verumptamen deus redimet animam meam de manu inferi cum acceperit me...2v...>de triplici illusione< et quia hiis tribus modis dyabolus illusit parentibus Christo facte sunt tres illusiones in domo pontificis coram Herode et ante Pylatum unde ecclesia ter flectit genu hodie dicendo agyos otheos agyos ychyrros agyos athanatos (!) adam filios suos---"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "11129"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Skinnkammaren"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "12:1 1560"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "SlA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "1r-2v Fer.VI p. palmas [parasceve]? 2r Spalte 1:...>§ qualiter a tertia morte eterne pene Christus< A morte [terti]a pene eterne liberavit nos morte sua sicut propheta ait verumptamen deus redimet animam meam de manu inferi cum acceperit me...2v...>de triplici illusione< et quia hiis tribus modis dyabolus illusit parentibus Christo facte sunt tres illusiones in domo pontificis coram Herode et ante Pylatum unde ecclesia ter flectit genu hodie dicendo agyos otheos agyos ychyrros agyos athanatos (!) adam filios suos---"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011130/manifest",
+      "type": "Manifest",
+      "label": {
+        "sv": [
+          "Codex 144 – signatur 11130"
+        ]
+      },
+      "summary": {
+        "sv": [
+          "Skinnkammaren, 13:6 1561-1562. IIr-IIv Text nicht identifiziert. IIrv Ascensio? IIr Spalte 1:...§>quare non statim post ascensionem missus est spiritus sanctus< Non statim autem post ascensionem missus est spiritus sanctus sed eos voluit expectare ad probationem fidei eorum et pacienciam et obedienciam..."
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "sv": [
+              "Signatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "11130"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestand"
+            ]
+          },
+          "value": {
+            "sv": [
+              "Skinnkammaren"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Bestandssignatur"
+            ]
+          },
+          "value": {
+            "sv": [
+              "13:6 1561-1562"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Institution"
+            ]
+          },
+          "value": {
+            "sv": [
+              "SlA"
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Datering"
+            ]
+          },
+          "value": {
+            "sv": [
+              "14. Jh."
+            ]
+          }
+        },
+        {
+          "label": {
+            "sv": [
+              "Innehåll"
+            ]
+          },
+          "value": {
+            "sv": [
+              "IIr-IIv Text nicht identifiziert. IIrv Ascensio? IIr Spalte 1:...§>quare non statim post ascensionem missus est spiritus sanctus< Non statim autem post ascensionem missus est spiritus sanctus sed eos voluit expectare ad probationem fidei eorum et pacienciam et obedienciam..."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
