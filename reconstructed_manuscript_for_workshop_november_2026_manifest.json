@@ -1,0 +1,247 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "type": "Manifest",
+  "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001",
+  "label": {
+    "en": [
+      "Reconstructed Manuscript for Workshop November 2026"
+    ]
+  },
+  "summary": {
+    "en": [
+      ""
+    ]
+  },
+  "requiredStatement": {
+    "label": {
+      "en": [
+        "Attribution"
+      ]
+    },
+    "value": {
+      "en": [
+        ""
+      ]
+    }
+  },
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Created"
+        ]
+      },
+      "value": {
+        "en": [
+          "2026-11-06T07:34:25.740Z"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Source Manifests"
+        ]
+      },
+      "value": {
+        "en": [
+          "https://melod.uib.no/iiif/presentation/nra/3d592c6a-412e-47b6-afe8-071350f958f3/manifest.json,  https://melod.uib.no/iiif/presentation/nra/04fc8d3e-0714-4209-b4ca-15a3025d57a4/manifest.json,  https://melod.uib.no/iiif/presentation/nra/5f22ef1a-8e24-434f-9686-c70459226dd1/manifest.json,  https://melod.uib.no/iiif/presentation/nra/d3943bee-5fa5-4f07-ac41-4f3a34476fd5/manifest.json,  https://melod.uib.no/iiif/presentation/nra/cdb2befc-1358-4e9e-8cd7-f24c12687070/manifest.json,  https://melod.uib.no/iiif/presentation/nra/a7a6c346-2066-4f79-9526-d69317c3a3f6/manifest.json,  https://melod.uib.no/iiif/presentation/nra/0336bf52-7691-4350-af64-5f70bd9f59b4/manifest.json,  https://melod.uib.no/iiif/presentation/nra/eef0d17a-1784-49c6-b8e1-720628581dc1/manifest.json,  https://melod.uib.no/iiif/presentation/nra/bea88f5b-22a0-433d-b4b4-d70e99361238/manifest.json,  https://melod.uib.no/iiif/presentation/nra/4f86299f-dbe3-410e-895b-53c80f4bb845/manifest.json, https://melod.uib.no/iiif/presentation/ad-hoc/LUL-0009/manifest.json"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/ccb69bfd-4fec-4a57-a272-f27e79b97fb8",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Saint Adrianus of Nicomedia, 8 September"
+        ]
+      },
+      "width": 5168,
+      "height": 7462,
+      "items": [
+        {
+          "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/ccb69bfd-4fec-4a57-a272-f27e79b97fb8/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/ccb69bfd-4fec-4a57-a272-f27e79b97fb8/annotation/54e40a09-5c85-4334-8e8f-1ca24ed3f3ef",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://melod.uib.no/iiif/nra/cdb2befc-1358-4e9e-8cd7-f24c12687070/_canvas-2/nra-lf-0021-0102-b/full/max/0/default.jpg",
+                  "type": "Image",
+                  "height": 1877,
+                  "width": 3563,
+                  "service": [
+                    {
+                      "id": "https://melod.uib.no/iiif/nra/cdb2befc-1358-4e9e-8cd7-f24c12687070/_canvas-2/nra-lf-0021-0102-b",
+                      "type": "ImageService3",
+                      "profile": "level2"
+                    }
+                  ],
+                  "format": "image/jpeg"
+                },
+                "selector": {
+                  "type": "ImageApiSelector",
+                  "region": "1939,136,1219,1692"
+                }
+              },
+              "target": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/ccb69bfd-4fec-4a57-a272-f27e79b97fb8#xywh=12,5728,1219,1692"
+            },
+            {
+              "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/ccb69bfd-4fec-4a57-a272-f27e79b97fb8/annotation/f971194c-e3a2-4c9e-bbf3-dc2592f6550d",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://melod.uib.no/iiif/nra/cdb2befc-1358-4e9e-8cd7-f24c12687070/_canvas-2/nra-lf-0021-0102-b/full/max/0/default.jpg",
+                  "type": "Image",
+                  "height": 1877,
+                  "width": 3563,
+                  "service": [
+                    {
+                      "id": "https://melod.uib.no/iiif/nra/cdb2befc-1358-4e9e-8cd7-f24c12687070/_canvas-2/nra-lf-0021-0102-b",
+                      "type": "ImageService3",
+                      "profile": "level2"
+                    }
+                  ],
+                  "format": "image/jpeg"
+                },
+                "selector": {
+                  "type": "ImageApiSelector",
+                  "region": "665,136,1277,1705"
+                }
+              },
+              "target": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/ccb69bfd-4fec-4a57-a272-f27e79b97fb8#xywh=2206,1374,1282,1712"
+            }
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/ccb69bfd-4fec-4a57-a272-f27e79b97fb8/annotations/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/ccb69bfd-4fec-4a57-a272-f27e79b97fb8/annotation/d25c4a1a-4095-4568-a1f0-abdb9f6bc8fb",
+              "type": "Annotation",
+              "motivation": "commenting",
+              "body": {
+                "type": "TextualBody",
+                "value": "<p><span style=\"font-size: 110px;\">Oslo, NRA, Lat. fragm. 21, 1v</span></p>",
+                "format": "text/html"
+              },
+              "target": {
+                "type": "SpecificResource",
+                "source": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/ccb69bfd-4fec-4a57-a272-f27e79b97fb8",
+                "selector": {
+                  "type": "FragmentSelector",
+                  "conformsTo": "http://www.w3.org/TR/media-frags/",
+                  "value": "xywh=pixel:2207,3126,1361,277"
+                }
+              }
+            },
+            {
+              "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/ccb69bfd-4fec-4a57-a272-f27e79b97fb8/annotation/b186b765-d556-4d02-a77e-cffbb36a9d28",
+              "type": "Annotation",
+              "motivation": "commenting",
+              "body": {
+                "type": "TextualBody",
+                "value": "<p><span style=\"font-size: 110px;\">Oslo, NRA, Lat. fragm. 21, 2v</span></p>",
+                "format": "text/html"
+              },
+              "target": {
+                "type": "SpecificResource",
+                "source": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/ccb69bfd-4fec-4a57-a272-f27e79b97fb8",
+                "selector": {
+                  "type": "FragmentSelector",
+                  "conformsTo": "http://www.w3.org/TR/media-frags/",
+                  "value": "xywh=pixel:21,5489,1860,258"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/fe99d2d1-82ef-4061-b0e2-86e658f1db37",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Saint Adrianus of Nicomedia, 8 September"
+        ]
+      },
+      "width": 5168,
+      "height": 7462,
+      "items": [
+        {
+          "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/fe99d2d1-82ef-4061-b0e2-86e658f1db37/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/fe99d2d1-82ef-4061-b0e2-86e658f1db37/annotation/2dc96cf7-35c2-463e-a951-756d10581a12",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://melod.uib.no/iiif/nra/a7a6c346-2066-4f79-9526-d69317c3a3f6/_canvas-2/nra-lf-0006-01-b/full/max/0/default.jpg",
+                  "type": "Image",
+                  "height": 1644,
+                  "width": 3540,
+                  "service": [
+                    {
+                      "id": "https://melod.uib.no/iiif/nra/a7a6c346-2066-4f79-9526-d69317c3a3f6/_canvas-2/nra-lf-0006-01-b",
+                      "type": "ImageService3",
+                      "profile": "level2"
+                    }
+                  ],
+                  "format": "image/jpeg"
+                },
+                "selector": {
+                  "type": "ImageApiSelector",
+                  "region": "474,45,2746,1599"
+                }
+              },
+              "target": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/fe99d2d1-82ef-4061-b0e2-86e658f1db37#xywh=17,4431,5168,3009"
+            }
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/fe99d2d1-82ef-4061-b0e2-86e658f1db37/annotations/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/fe99d2d1-82ef-4061-b0e2-86e658f1db37/annotation/501c2fdc-8285-4fc8-9b19-bf87dc05c7d5",
+              "type": "Annotation",
+              "motivation": "commenting",
+              "body": {
+                "type": "TextualBody",
+                "value": "<p><span style=\"font-size: 154px;\">Oslo, NRA, Lat. fragm. 6, 1r</span></p>",
+                "format": "text/html"
+              },
+              "target": {
+                "type": "SpecificResource",
+                "source": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/fe99d2d1-82ef-4061-b0e2-86e658f1db37",
+                "selector": {
+                  "type": "FragmentSelector",
+                  "conformsTo": "http://www.w3.org/TR/media-frags/",
+                  "value": "xywh=pixel:23,4206,1815,275"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
