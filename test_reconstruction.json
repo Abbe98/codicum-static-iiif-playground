@@ -33,7 +33,7 @@
       },
       "value": {
         "en": [
-          "2026-12-03T12:08:54.661Z"
+          "2026-12-03T12:37:24.246Z"
         ]
       }
     },
@@ -57,7 +57,7 @@
       },
       "value": {
         "en": [
-          "https://melod.uib.no/iiif/presentation/nra/3d592c6a-412e-47b6-afe8-071350f958f3/manifest.json,  https://melod.uib.no/iiif/presentation/nra/04fc8d3e-0714-4209-b4ca-15a3025d57a4/manifest.json,  https://melod.uib.no/iiif/presentation/nra/5f22ef1a-8e24-434f-9686-c70459226dd1/manifest.json,  https://melod.uib.no/iiif/presentation/nra/d3943bee-5fa5-4f07-ac41-4f3a34476fd5/manifest.json,  https://melod.uib.no/iiif/presentation/nra/cdb2befc-1358-4e9e-8cd7-f24c12687070/manifest.json,  https://melod.uib.no/iiif/presentation/nra/a7a6c346-2066-4f79-9526-d69317c3a3f6/manifest.json,  https://melod.uib.no/iiif/presentation/nra/0336bf52-7691-4350-af64-5f70bd9f59b4/manifest.json,  https://melod.uib.no/iiif/presentation/nra/eef0d17a-1784-49c6-b8e1-720628581dc1/manifest.json,  https://melod.uib.no/iiif/presentation/nra/bea88f5b-22a0-433d-b4b4-d70e99361238/manifest.json,  https://melod.uib.no/iiif/presentation/nra/4f86299f-dbe3-410e-895b-53c80f4bb845/manifest.json, https://melod.uib.no/iiif/presentation/ad-hoc/LUL-0009/manifest.json, https://lbiiif.riksarkivet.se/arkis!R1006442/manifest, https://lbiiif.riksarkivet.se/arkis!R1006443/manifest, https://lbiiif.riksarkivet.se/arkis!R1006444/manifest, https://lbiiif.riksarkivet.se/arkis!R1006499/manifest, https://lbiiif.riksarkivet.se/arkis!R1006500/manifest, https://lbiiif.riksarkivet.se/arkis!R1006576/manifest, https://lbiiif.riksarkivet.se/arkis!R1006643/manifest, https://lbiiif.riksarkivet.se/arkis!R1006692/manifest, https://lbiiif.riksarkivet.se/arkis!R1006693/manifest, https://lbiiif.riksarkivet.se/arkis!R1006694/manifest, https://lbiiif.riksarkivet.se/arkis!R1006720/manifest, https://lbiiif.riksarkivet.se/arkis!R1006763/manifest, https://lbiiif.riksarkivet.se/arkis!R1006764/manifest, https://lbiiif.riksarkivet.se/arkis!R1006765/manifest, https://lbiiif.riksarkivet.se/arkis!R1006815/manifest, https://lbiiif.riksarkivet.se/arkis!R1006816/manifest, https://lbiiif.riksarkivet.se/arkis!R1006837/manifest, https://lbiiif.riksarkivet.se/arkis!R1006857/manifest, https://lbiiif.riksarkivet.se/arkis!R1006875/manifest, https://lbiiif.riksarkivet.se/arkis!R1006876/manifest, https://lbiiif.riksarkivet.se/arkis!R1006921/manifest, https://lbiiif.riksarkivet.se/arkis!R1006922/manifest, https://lbiiif.riksarkivet.se/arkis!R1006955/manifest, https://lbiiif.riksarkivet.se/arkis!R1006956/manifest, https://lbiiif.riksarkivet.se/arkis!R1006957/manifest, https://lbiiif.riksarkivet.se/arkis!R1006994/manifest, https://lbiiif.riksarkivet.se/arkis!R1006995/manifest, https://lbiiif.riksarkivet.se/arkis!R1007041/manifest, https://lbiiif.riksarkivet.se/arkis!R1007042/manifest, https://lbiiif.riksarkivet.se/arkis!R1009281/manifest, https://lbiiif.riksarkivet.se/arkis!R1010695/manifest, https://lbiiif.riksarkivet.se/arkis!R1010796/manifest"
+          "https://melod.uib.no/iiif/presentation/nra/3d592c6a-412e-47b6-afe8-071350f958f3/manifest.json,   https://melod.uib.no/iiif/presentation/nra/04fc8d3e-0714-4209-b4ca-15a3025d57a4/manifest.json,   https://melod.uib.no/iiif/presentation/nra/5f22ef1a-8e24-434f-9686-c70459226dd1/manifest.json,   https://melod.uib.no/iiif/presentation/nra/d3943bee-5fa5-4f07-ac41-4f3a34476fd5/manifest.json,   https://melod.uib.no/iiif/presentation/nra/cdb2befc-1358-4e9e-8cd7-f24c12687070/manifest.json,   https://melod.uib.no/iiif/presentation/nra/a7a6c346-2066-4f79-9526-d69317c3a3f6/manifest.json,   https://melod.uib.no/iiif/presentation/nra/0336bf52-7691-4350-af64-5f70bd9f59b4/manifest.json,   https://melod.uib.no/iiif/presentation/nra/eef0d17a-1784-49c6-b8e1-720628581dc1/manifest.json,   https://melod.uib.no/iiif/presentation/nra/bea88f5b-22a0-433d-b4b4-d70e99361238/manifest.json,   https://melod.uib.no/iiif/presentation/nra/4f86299f-dbe3-410e-895b-53c80f4bb845/manifest.json,  https://melod.uib.no/iiif/presentation/ad-hoc/LUL-0009/manifest.json,  https://lbiiif.riksarkivet.se/arkis!R1006442/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006443/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006444/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006499/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006500/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006576/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006643/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006692/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006693/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006694/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006720/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006763/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006764/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006765/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006815/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006816/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006837/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006857/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006875/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006876/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006921/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006922/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006955/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006956/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006957/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006994/manifest,  https://lbiiif.riksarkivet.se/arkis!R1006995/manifest,  https://lbiiif.riksarkivet.se/arkis!R1007041/manifest,  https://lbiiif.riksarkivet.se/arkis!R1007042/manifest,  https://lbiiif.riksarkivet.se/arkis!R1009281/manifest,  https://lbiiif.riksarkivet.se/arkis!R1010695/manifest,  https://lbiiif.riksarkivet.se/arkis!R1010796/manifest"
         ]
       }
     }
@@ -72,7 +72,7 @@
         ]
       },
       "width": 5168,
-      "height": 24257,
+      "height": 7540,
       "service": {
         "@context": "http://iiif.io/api/annex/services/physdim/1/context.json",
         "profile": "http://iiif.io/api/annex/services/physdim",
@@ -85,7 +85,7 @@
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/f52469ac-b331-499f-9721-6a40d07014fd/annotation/3b890111-3753-4fca-b02f-a614a777ac41",
+              "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/f52469ac-b331-499f-9721-6a40d07014fd/annotation/d34d1a5c-8bfd-4013-81fa-11dc8d41b1c8",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -112,7 +112,7 @@
               "target": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/f52469ac-b331-499f-9721-6a40d07014fd#xywh=34,5706,1236,1711"
             },
             {
-              "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/f52469ac-b331-499f-9721-6a40d07014fd/annotation/936aaf77-3d63-4715-94a1-cc3c528e35fc",
+              "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/f52469ac-b331-499f-9721-6a40d07014fd/annotation/632ccc0e-5245-4311-9217-a638d5dc5dc3",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -147,7 +147,7 @@
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/f52469ac-b331-499f-9721-6a40d07014fd/annotation/05e1ece8-9290-41ca-848d-59fc48c67f8d",
+              "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/f52469ac-b331-499f-9721-6a40d07014fd/annotation/https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/f52469ac-b331-499f-9721-6a40d07014fd/annotation/05e1ece8-9290-41ca-848d-59fc48c67f8d",
               "type": "Annotation",
               "motivation": "commenting",
               "body": {
@@ -178,7 +178,7 @@
         ]
       },
       "width": 5168,
-      "height": 23434,
+      "height": 7540,
       "service": {
         "@context": "http://iiif.io/api/annex/services/physdim/1/context.json",
         "profile": "http://iiif.io/api/annex/services/physdim",
@@ -191,7 +191,7 @@
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/c0b4de67-d0ec-4952-b24b-b9cb6e27d703/annotation/992dc59e-dfd3-47ef-8434-818866cf8873",
+              "id": "https://iiif-workbench-v2.rainersimon.io/manifest/0001/canvas/c0b4de67-d0ec-4952-b24b-b9cb6e27d703/annotation/a03b4f54-0685-4fea-846e-16e021217ed0",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -230,7 +230,7 @@
         ]
       },
       "width": 5168,
-      "height": 23434,
+      "height": 7540,
       "service": {
         "@context": "http://iiif.io/api/annex/services/physdim/1/context.json",
         "profile": "http://iiif.io/api/annex/services/physdim",
